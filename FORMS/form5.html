@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Count Demo</title>
+</head>
+<body>
+<form>
+    <h3>Personal Information Area</h3>
+    Name: <input type="text" name="name"></form><br>
+<form>
+    <h3>Home Address Information Area</h3>
+    Address: <input type="text" name="address"></form><br>
+<form>
+    <h3>Delivery Type Area</h3>
+    Delivery Speed: <input type="text" name="speed"><br><br>
+    Click the button below to count the number of forms:<br><br>
+    <input type="button" value="Count forms" onclick="document.getElementById('total').value=document.forms.length">
+  </form><br>
+<p>The total number of forms in this page is:</p>
+  <input type="text" id="total" readonly>
+</body>
+</html>

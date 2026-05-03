@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+    <head>
+    <title>FORM 1</title>
+    <meta charset="UTF-8">
+    <meta name ="viewport" content="width=device-width,initial-scale=1.0">
+</head>
+<body>
+    <center>
+    <fieldset style="width: 50%;background-color:lightpink;">
+        <h2>STUDENT REGISTRATION FROM</h2>
+        <form>
+        <label for="ROLL NO:">ROLL NO :</label>
+        <input type="text" id="ROLL NO:" name="ROLL NO:" size="50" required autofocus><br><br>
+        <label for="Student Name:">Student Name  :</label>
+        <input type="text" id="First Name:" name="First name:" placeholder="Firstname"required autofocus> -
+        <input type="text" id="Last name:" name="Last name:" placeholder="Lastname"required autofocus><br><br>
+        <label for="Father's Name:">Father's Name :</label>
+        <input type="text" id="Father's Name:" name="Fathers's Name:" size="45" required autofocus><br><br>
+        <label for="Date of Birth :">Date of Birth :</label>
+        <input type="text" name="day" size="5" placeholder="Day"> -
+        <input type="text" name="month" size="5" placeholder="Month"> -
+        <input type="text" name="Year" size="5" placeholder="Year"> (DD-MM-YYYY) <br><br>
+        <label for="Mobile No :">Mobile No :</label>
+        <select name="country_code">
+            <option value="+91">+91</option>
+        </select>
+        <input type="text" id="Mobile No:" name="Mobile No:"><br><br>
+        <label for="Email">Email :</label>
+        <input type="text" id="Email" name="Email" size="45"><br><br>
+        <label for="Password">Password :</label>
+        <input type="text" id="Password" name="Password" size="45"><br><br>
+        <label for="Gender">Gender :</label>
+        <input type="radio"id="Male" name="Male" value="Male">
+        <label for="Male">Male</label>
+        <input type="radio"id="Female" name="Female" value="Female">
+        <label for="Female">Female</label><br><br>
+        <label for="Department:">Department :</label>
+        <input type="checkbox" name="Dept" value="CSE">CSE 
+        <input type="checkbox" name="Dept" value="IT">IT
+        <input type="checkbox" name="dept" value="ECE">ECE
+        <input type="checkbox" name="dept" value="CIVIL">CIVIL
+        <input type="checkbox" name="dept" value="MECH">MECH<br><br>
+        <label for="cousre">Cousre :</label>
+        <select id="Cousre" name="Cousre">
+            <option>-------------Select Current Cousre's-------------</option>
+            <option value="B.TECH">B.TECH</option>
+            <option value="M.TECH">M.TECH</option>
+            <option value="B.Sc">B.Sc</option>
+            <option value="M.Sc">M.Sc</option>
+        </select><br></br>
+        <label for="Photo">Student Photo :</label>
+        <input type="file" id="Photo" name="Photo"><br><br>
+        <label for="city">City :</label>
+        <input type="text" id="city" name="city"><br><br>
+        <label for="address">Address :</label><br>
+        <textarea id="address" name="address" rows="4" cols="40"></textarea><br><br>
+        <input type="submit" value="Register">
+        </form>
+    </center>
+    </fieldset>
+</body>
